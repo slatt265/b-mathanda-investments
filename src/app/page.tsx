@@ -11,7 +11,7 @@ export default function Home() {
             <div>
               <span className="inline-flex items-center gap-2 rounded-full border border-[#e7dfd3] bg-white px-4 py-1.5 text-xs font-medium text-[#1c2b36]/70">
                 <Sparkles size={13} className="text-[#c2542b]" />
-                Since 2020 · Johannesburg
+                Since 2020 · Thyolo, Malawi
               </span>
 
               <h1 className="mt-6 display text-4xl font-bold leading-[1.1] tracking-tight text-[#1c2b36] sm:text-5xl lg:text-6xl">
@@ -25,7 +25,8 @@ export default function Home() {
 
               <p className="mt-6 max-w-md text-base leading-relaxed text-[#1c2b36]/70 sm:text-lg">
                 B Mathanda Investments supplies stationery, soft drinks, snacks,
-                biscuits and full catering for meetings, weddings and functions.
+                biscuits and full catering for meetings, weddings and functions —
+                delivering <strong className="text-[#1c2b36]">across all of Malawi</strong>.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3">
@@ -55,8 +56,8 @@ export default function Home() {
                   <p className="mt-1 text-xs text-[#1c2b36]/60">Product lines</p>
                 </div>
                 <div>
-                  <p className="display text-2xl font-bold text-[#1c2b36]">100%</p>
-                  <p className="mt-1 text-xs text-[#1c2b36]/60">On-time delivery</p>
+                  <p className="display text-2xl font-bold text-[#1c2b36]">All Malawi</p>
+                  <p className="mt-1 text-xs text-[#1c2b36]/60">Nationwide delivery</p>
                 </div>
               </div>
             </div>
@@ -70,7 +71,7 @@ export default function Home() {
                     What we supply
                   </p>
                   <span className="rounded-full bg-[#c2542b]/10 px-2.5 py-1 text-[10px] font-semibold text-[#c2542b]">
-                    LIVE
+                    MALAWI-WIDE
                   </span>
                 </div>
                 <div className="mt-6 space-y-4">
@@ -92,6 +93,10 @@ export default function Home() {
                     </div>
                   ))}
                 </div>
+                <p className="mt-6 flex items-center gap-2 text-xs text-[#1c2b36]/55">
+                  <Truck size={13} className="text-[#c2542b]" />
+                  Delivering to Blantyre, Lilongwe, Mzuzu, Zomba & beyond
+                </p>
               </div>
             </div>
           </div>
@@ -112,7 +117,7 @@ export default function Home() {
 
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { icon: Truck, title: "Reliable delivery", text: "On-time drop-offs across Gauteng — we plan around your event." },
+              { icon: Truck, title: "Nationwide delivery", text: "We supply and deliver across all of Malawi — from Thyolo to Mzuzu." },
               { icon: PackageCheck, title: "Bulk pricing", text: "Fair, competitive rates with discounts on bulk orders." },
               { icon: Users, title: "Event-ready", text: "From boardroom meetings to 200-guest weddings — we scale." },
               { icon: Sparkles, title: "Fresh stock", text: "Quality checked products, chilled on request." },
@@ -136,6 +141,29 @@ export default function Home() {
         </div>
       </section>
 
+      {/* COVERAGE STRIP */}
+      <section className="border-b border-[#e7dfd3] bg-[#1c2b36] py-10">
+        <div className="mx-auto max-w-6xl px-6">
+          <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
+            <div>
+              <p className="display text-xl font-bold text-[#faf7f2]">
+                Serving all of Malawi
+              </p>
+              <p className="mt-1 text-sm text-[#faf7f2]/65">
+                Thyolo · Blantyre · Zomba · Lilongwe · Mzuzu · Mangochi · and beyond
+              </p>
+            </div>
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-2.5 text-sm font-semibold text-[#faf7f2] transition hover:border-[#c2542b] hover:text-[#c2542b]"
+            >
+              Ask about delivery
+              <ArrowRight size={15} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="mx-auto max-w-6xl px-6 py-20">
         <div className="relative overflow-hidden rounded-3xl bg-[#1c2b36] px-8 py-14 text-center sm:px-14">
@@ -147,7 +175,7 @@ export default function Home() {
             </h2>
             <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-[#faf7f2]/70 sm:text-base">
               Tell us what you need and we'll put together a package that fits
-              your guest count and budget.
+              your guest count and budget — wherever you are in Malawi.
             </p>
             <Link
               href="/order"
