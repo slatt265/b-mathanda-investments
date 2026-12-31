@@ -7,7 +7,7 @@ const WHATSAPP_NUMBER = "265894121212";
 
 export default function ItemCard({ item }: { item: Item }) {
   const message = encodeURIComponent(
-    `Hi B Mathanda Investments, I'm interested in ordering: ${item.name} (${item.price} / ${item.unit}). Could you please assist me?`
+    `Hi B Mathanda Investments, I'm interested in ordering: ${item.name}. Could you please assist me?`
   );
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 
@@ -31,16 +31,11 @@ export default function ItemCard({ item }: { item: Item }) {
         {item.description}
       </p>
 
-      <div className="mt-4 flex items-baseline gap-1.5">
-        <span className="display text-xl font-bold text-[#1c2b36]">{item.price}</span>
-        <span className="text-xs text-[#1c2b36]/50">/ {item.unit}</span>
-      </div>
-
       <a
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-[#1c2b36] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#25D366]"
+        className="mt-5 flex items-center justify-center gap-2 rounded-xl bg-[#1c2b36] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#25D366]"
       >
         <MessageCircle size={16} />
         Contact Supplier
