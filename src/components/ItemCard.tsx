@@ -3,7 +3,7 @@
 import { Item } from "@/data/items";
 import { MessageCircle } from "lucide-react";
 
-const WHATSAPP_NUMBER = "27123456789"; // change to real number (no + or spaces)
+const WHATSAPP_NUMBER = "265894121212";
 
 export default function ItemCard({ item }: { item: Item }) {
   const message = encodeURIComponent(

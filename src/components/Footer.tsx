@@ -20,8 +20,8 @@ export default function Footer() {
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#faf7f2]/70">
               Supplying stationery, soft drinks, snacks, biscuits and complete
-              function catering across Gauteng — for meetings, weddings and
-              every occasion in between.
+              function catering across all of Malawi — based in Thyolo, for
+              meetings, weddings and every occasion in between.
             </p>
           </div>
 
@@ -44,17 +44,20 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-[#faf7f2]/75">
               <li className="flex gap-2.5">
                 <Phone size={15} className="mt-0.5 shrink-0 text-[#c2542b]" />
-                <a href="tel:+27123456789" className="hover:text-white">+27 12 345 6789</a>
+                <a href="tel:+265894121212" className="hover:text-white">0894 121 212</a>
               </li>
               <li className="flex gap-2.5">
                 <Mail size={15} className="mt-0.5 shrink-0 text-[#c2542b]" />
-                <a href="mailto:orders@bmathanda.co.za" className="hover:text-white">
-                  orders@bmathanda.co.za
+                <a
+                  href="mailto:mathandabenard3@gmail.com"
+                  className="hover:text-white break-all"
+                >
+                  mathandabenard3@gmail.com
                 </a>
               </li>
               <li className="flex gap-2.5">
                 <MapPin size={15} className="mt-0.5 shrink-0 text-[#c2542b]" />
-                <span>123 Main St, Johannesburg, 2000</span>
+                <span>Thyolo, Southern Region, Malawi</span>
               </li>
               <li className="flex gap-2.5">
                 <Clock size={15} className="mt-0.5 shrink-0 text-[#c2542b]" />
@@ -66,7 +69,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-[#faf7f2]/50 sm:flex-row">
           <p>© {new Date().getFullYear()} B Mathanda Investments. All rights reserved.</p>
-          <p>Stationery · Soft Drinks · Snacks · Biscuits · Function Catering</p>
+          <p>Stationery · Soft Drinks · Snacks · Biscuits · Function Catering · Malawi-wide</p>
         </div>
       </div>
     </footer>

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Phone, Mail, MapPin, Clock, MessageCircle, Send } from "lucide-react";
 
-const WHATSAPP_NUMBER = "27123456789";
+const WHATSAPP_NUMBER = "265894121212";
 
 export default function ContactPage() {
   const [sent, setSent] = useState(false);
@@ -29,12 +29,12 @@ export default function ContactPage() {
           Let's talk about your event.
         </h1>
         <p className="mt-4 text-base text-[#1c2b36]/65">
-          Send us a message and we'll get back to you within two business hours.
+          Based in Thyolo, delivering across all of Malawi. Send us a message
+          and we'll get back to you within two business hours.
         </p>
       </div>
 
       <div className="mt-12 grid gap-8 md:grid-cols-5">
-        {/* Contact info */}
         <div className="md:col-span-2">
           <div className="h-full rounded-3xl bg-[#1c2b36] p-8 text-[#faf7f2]">
             <h2 className="display text-xl font-bold">Reach us directly</h2>
@@ -50,25 +50,25 @@ export default function ContactPage() {
                     Phone
                   </p>
                   <a
-                    href="tel:+27123456789"
+                    href="tel:+265894121212"
                     className="mt-1 block text-sm hover:text-[#c2542b]"
                   >
-                    +27 12 345 6789
+                    0894 121 212
                   </a>
                 </div>
               </li>
 
               <li className="flex gap-3">
                 <Mail size={18} className="mt-0.5 shrink-0 text-[#c2542b]" />
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs uppercase tracking-wider text-[#faf7f2]/50">
                     Email
                   </p>
                   <a
-                    href="mailto:orders@bmathanda.co.za"
-                    className="mt-1 block text-sm hover:text-[#c2542b]"
+                    href="mailto:mathandabenard3@gmail.com"
+                    className="mt-1 block text-sm break-all hover:text-[#c2542b]"
                   >
-                    orders@bmathanda.co.za
+                    mathandabenard3@gmail.com
                   </a>
                 </div>
               </li>
@@ -79,7 +79,10 @@ export default function ContactPage() {
                   <p className="text-xs uppercase tracking-wider text-[#faf7f2]/50">
                     Address
                   </p>
-                  <p className="mt-1 text-sm">123 Main Street, Johannesburg, 2000</p>
+                  <p className="mt-1 text-sm">Thyolo, Southern Region, Malawi</p>
+                  <p className="text-xs text-[#faf7f2]/60">
+                    Delivering across all of Malawi
+                  </p>
                 </div>
               </li>
 
@@ -107,7 +110,6 @@ export default function ContactPage() {
           </div>
         </div>
 
-        {/* Form */}
         <div className="md:col-span-3">
           <form
             onSubmit={handleSubmit}
@@ -117,7 +119,8 @@ export default function ContactPage() {
               Send us a message
             </h2>
             <p className="mt-1 text-sm text-[#1c2b36]/60">
-              Tell us what you need and we'll put a quote together.
+              Tell us what you need and we'll put a quote together — anywhere in
+              Malawi.
             </p>
 
             <div className="mt-8 space-y-5">
@@ -133,7 +136,7 @@ export default function ContactPage() {
                   name="name"
                   type="text"
                   required
-                  placeholder="e.g. Thabo Mokoena"
+                  placeholder="e.g. Benard Mathanda"
                   className="mt-2 w-full rounded-xl border border-[#e7dfd3] bg-[#faf7f2] px-4 py-3 text-sm focus:border-[#c2542b] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#c2542b]/10"
                 />
               </div>
@@ -166,10 +169,26 @@ export default function ContactPage() {
                     id="phone"
                     name="phone"
                     type="tel"
-                    placeholder="+27 82 123 4567"
+                    placeholder="0894 121 212"
                     className="mt-2 w-full rounded-xl border border-[#e7dfd3] bg-[#faf7f2] px-4 py-3 text-sm focus:border-[#c2542b] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#c2542b]/10"
                   />
                 </div>
+              </div>
+
+              <div>
+                <label
+                  htmlFor="location"
+                  className="block text-xs font-semibold uppercase tracking-wider text-[#1c2b36]/70"
+                >
+                  Delivery town / district
+                </label>
+                <input
+                  id="location"
+                  name="location"
+                  type="text"
+                  placeholder="e.g. Blantyre, Lilongwe, Mzuzu..."
+                  className="mt-2 w-full rounded-xl border border-[#e7dfd3] bg-[#faf7f2] px-4 py-3 text-sm focus:border-[#c2542b] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#c2542b]/10"
+                />
               </div>
 
               <div>
@@ -184,7 +203,7 @@ export default function ContactPage() {
                   name="message"
                   required
                   rows={5}
-                  placeholder="e.g. I need stationery for 20 people and snacks for a meeting on Friday..."
+                  placeholder="e.g. I need stationery for 20 people and snacks for a meeting in Blantyre on Friday..."
                   className="mt-2 w-full resize-none rounded-xl border border-[#e7dfd3] bg-[#faf7f2] px-4 py-3 text-sm focus:border-[#c2542b] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#c2542b]/10"
                 />
               </div>

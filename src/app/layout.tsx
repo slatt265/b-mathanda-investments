@@ -11,9 +11,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "B Mathanda Investments | Supplies & Function Catering",
+  title: "B Mathanda Investments | Supplies & Function Catering — Malawi",
   description:
-    "Stationery, soft drinks, snacks, biscuits and full function catering for meetings, weddings and events.",
+    "Stationery, soft drinks, snacks, biscuits and full function catering for meetings, weddings and events. Based in Thyolo, delivering across all of Malawi.",
 };
 
 export default function RootLayout({

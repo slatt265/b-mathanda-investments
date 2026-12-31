@@ -10,12 +10,12 @@ export default function AboutPage() {
             About Us
           </p>
           <h1 className="mt-4 display text-4xl font-bold leading-tight tracking-tight text-[#1c2b36] sm:text-5xl">
-            A local supplier that treats your event like our own.
+            A Malawian supplier that treats your event like our own.
           </h1>
           <p className="mt-6 text-base leading-relaxed text-[#1c2b36]/70 sm:text-lg">
-            B Mathanda Investments was built on a simple idea: make it easy for
-            businesses and families to get the supplies and catering they need,
-            without the stress.
+            Based in Thyolo, B Mathanda Investments was built on a simple idea:
+            make it easy for businesses and families across Malawi to get the
+            supplies and catering they need, without the stress.
           </p>
         </div>
 
@@ -23,20 +23,21 @@ export default function AboutPage() {
           <div className="space-y-5 text-[#1c2b36]/75">
             <p>
               We started in 2020 supplying stationery and snacks to local
-              offices and meetings. Word spread quickly, and soon we were being
-              asked to handle soft drinks, biscuits and full catering for
-              weddings, church gatherings and corporate events.
+              offices and meetings in Thyolo and Blantyre. Word spread quickly,
+              and soon we were being asked to handle soft drinks, biscuits and
+              full catering for weddings, church gatherings and corporate events.
             </p>
             <p>
               Today we supply a wide range of products and function catering
-              across Gauteng. Whether it's a small boardroom refreshment or a
-              full wedding buffet, we bring the same care and attention to
-              every order.
+              across all of Malawi — from the Southern Region to the Central and
+              Northern Regions. Whether it's a small boardroom refreshment in
+              Blantyre or a full wedding buffet in Mzuzu, we bring the same care
+              and attention to every order.
             </p>
             <p>
-              We're proud to be a South African-owned, community-focused
-              business. Our clients stay with us because we're reliable,
-              reachable, and we do what we say we'll do.
+              We're proud to be a Malawian-owned, community-focused business.
+              Our clients stay with us because we're reliable, reachable, and we
+              do what we say we'll do.
             </p>
           </div>
 
@@ -48,7 +49,7 @@ export default function AboutPage() {
                   { label: "Founded", value: "2020" },
                   { label: "Events supplied", value: "150+" },
                   { label: "Product lines", value: "50+" },
-                  { label: "Delivery area", value: "Gauteng" },
+                  { label: "Delivery area", value: "All Malawi" },
                 ].map((s) => (
                   <div key={s.label}>
                     <p className="display text-2xl font-bold text-[#c2542b]">
@@ -65,7 +66,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Values */}
       <section className="border-y border-[#e7dfd3] bg-white/60">
         <div className="mx-auto max-w-6xl px-6 py-16">
           <h2 className="flourish display text-3xl font-bold text-[#1c2b36]">
@@ -77,7 +77,7 @@ export default function AboutPage() {
               {
                 icon: Target,
                 title: "Reliability",
-                text: "If we say it'll be there, it'll be there. Our delivery schedule is built around your event.",
+                text: "If we say it'll be there, it'll be there. Our delivery schedule is built around your event, anywhere in Malawi.",
               },
               {
                 icon: HeartHandshake,
@@ -109,25 +109,32 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* What we supply list */}
       <section className="mx-auto max-w-6xl px-6 py-16">
         <h2 className="flourish display text-3xl font-bold text-[#1c2b36]">
-          What we supply
+          Where we deliver
         </h2>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2">
+        <p className="mt-4 max-w-2xl text-base text-[#1c2b36]/65">
+          We supply and deliver across all of Malawi. Whether you're in the
+          Southern, Central or Northern Region — we can get your order to you.
+        </p>
+
+        <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            "Stationery for offices, schools and meetings",
-            "Soft drinks — chilled and delivered on request",
-            "Snacks, chips and mixed nuts for functions",
-            "Biscuits and tea-time favourites",
-            "Finger food and sandwich platters",
-            "Full function catering (weddings, parties, conferences)",
-          ].map((item) => (
-            <div key={item} className="flex items-start gap-3">
-              <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-[#c2542b]" />
-              <span className="text-sm leading-relaxed text-[#1c2b36]/80">
-                {item}
-              </span>
+            "Thyolo",
+            "Blantyre",
+            "Zomba",
+            "Mulanje",
+            "Lilongwe",
+            "Mangochi",
+            "Mzuzu",
+            "Nationwide",
+          ].map((town) => (
+            <div
+              key={town}
+              className="flex items-center gap-2.5 rounded-xl border border-[#e7dfd3] bg-white px-4 py-3"
+            >
+              <CheckCircle2 size={16} className="shrink-0 text-[#c2542b]" />
+              <span className="text-sm font-medium text-[#1c2b36]">{town}</span>
             </div>
           ))}
         </div>

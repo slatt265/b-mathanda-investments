@@ -4,7 +4,6 @@ import { ArrowRight, Truck, PackageCheck, Sparkles, Users } from "lucide-react";
 export default function Home() {
   return (
     <>
-      {/* HERO */}
       <section className="relative overflow-hidden">
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
           <div className="grid items-center gap-14 md:grid-cols-2">
@@ -45,7 +44,6 @@ export default function Home() {
                 </Link>
               </div>
 
-              {/* Stats */}
               <div className="mt-12 grid grid-cols-3 gap-6 border-t border-[#e7dfd3] pt-8">
                 <div>
                   <p className="display text-2xl font-bold text-[#1c2b36]">150+</p>
@@ -62,7 +60,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Decorative visual */}
             <div className="relative">
               <div className="absolute -right-10 -top-10 h-56 w-56 rounded-full bg-[#c2542b]/10 blur-3xl" />
               <div className="relative rounded-3xl border border-[#e7dfd3] bg-white p-8 shadow-[0_20px_60px_-25px_rgba(0,0,0,0.15)]">
@@ -103,7 +100,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* WHY US */}
       <section className="border-y border-[#e7dfd3] bg-white/60">
         <div className="mx-auto max-w-6xl px-6 py-16">
           <div className="mx-auto max-w-2xl text-center">
@@ -141,7 +137,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* COVERAGE STRIP */}
       <section className="border-b border-[#e7dfd3] bg-[#1c2b36] py-10">
         <div className="mx-auto max-w-6xl px-6">
           <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
@@ -164,7 +159,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA */}
       <section className="mx-auto max-w-6xl px-6 py-20">
         <div className="relative overflow-hidden rounded-3xl bg-[#1c2b36] px-8 py-14 text-center sm:px-14">
           <div className="absolute -left-16 -top-16 h-56 w-56 rounded-full bg-[#c2542b]/25 blur-3xl" />
